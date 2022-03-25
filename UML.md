@@ -1,6 +1,6 @@
 ## Class diagram
 
-<img width="839" alt="image" src="https://user-images.githubusercontent.com/60066872/158909262-2800c56b-9e50-4681-b669-2d6f46f4c1b7.png">
+![image](https://user-images.githubusercontent.com/61282340/160191844-d37192f1-c645-47ce-b93a-6a60bf227d45.png)
 
 ## State Machine
 
