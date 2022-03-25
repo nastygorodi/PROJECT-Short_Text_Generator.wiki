@@ -11,7 +11,7 @@
 <img width="1176" alt="image" src="https://user-images.githubusercontent.com/60066872/157765665-42ed2c40-b483-4264-9db3-a3a7e966abab.png">
 
 ## CRC-card MarkovChain
-<img width="1118" alt="image" src="https://user-images.githubusercontent.com/60066872/157765756-d0bd0256-5f5f-4201-8ec0-f056195c3969.png">
+<img width="1022" alt="image" src="https://user-images.githubusercontent.com/60066872/160190099-b97db595-053b-4227-8d9b-6c160c3bfc0f.png">
 
 ## CRC-card Generator
 <img width="1271" alt="image" src="https://user-images.githubusercontent.com/60066872/157765822-09568904-d8e4-4cdf-aa2e-86c3cdde43c5.png">
