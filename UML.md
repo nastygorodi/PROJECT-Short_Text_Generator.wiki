@@ -1,7 +1,7 @@
 ## Class diagram
 
-![image](https://user-images.githubusercontent.com/61282340/160191844-d37192f1-c645-47ce-b93a-6a60bf227d45.png)
+<img width="834" alt="image" src="https://user-images.githubusercontent.com/60066872/160657342-4f4371da-d76d-482a-b6a9-2f4aa3f1f11f.png">
 
 ## State Machine
 
-![image](https://user-images.githubusercontent.com/61282340/160196726-e7df8bbb-e23c-47d1-a92b-3637a621c6a5.png)
+<img width="985" alt="image" src="https://user-images.githubusercontent.com/60066872/160657236-91f0dc2e-a42d-4905-b261-58bb27ff50d4.png">
